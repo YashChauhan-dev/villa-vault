@@ -1,6 +1,8 @@
 .listCard{
     transition: opacity 0.2s ease-in-out;
     cursor: pointer;
+    width: 16rem;
+    border: none;
 }
 
 .cardImage:hover{

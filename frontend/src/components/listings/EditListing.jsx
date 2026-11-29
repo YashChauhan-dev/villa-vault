@@ -43,9 +43,9 @@ const EditListing = () => {
 
   return (
     <>
-      <h2>Edit your listing</h2>
       <form onSubmit={handleSubmit}>
-        <div style={{ margin: "3rem 7rem 7rem 7rem" }}>
+        <div className="row-3 mb-5">
+            <div className="col-8 offset-2">
           <div className="mb-3">
             <label htmlFor="title" className="form-label">
               Title:
@@ -94,7 +94,7 @@ const EditListing = () => {
           </div>
 
           <div className="row">
-            <div className="col">
+            <div className="col-3">
               <input
                 type="text"
                 className="form-control"
@@ -105,7 +105,7 @@ const EditListing = () => {
                 required
               />
             </div>
-            <div className="col">
+            <div className="col-3">
               <input
                 type="text"
                 className="form-control"
@@ -117,7 +117,7 @@ const EditListing = () => {
                 required
               />
             </div>
-            <div className="col">
+            <div className="col-3">
               <input
                 type="text"
                 className="form-control"
@@ -128,9 +128,9 @@ const EditListing = () => {
                 required
               />
             </div>
+            <button className="btn btn-primary col-1">Submit</button>
           </div>
-          <br />
-          <button className="btn btn-primary">Submit</button>
+        </div>
         </div>
       </form>
     </>

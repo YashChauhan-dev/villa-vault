@@ -28,19 +28,19 @@ const ShowListing = () => {
 
   return (
     <> 
-      <div className={`card`} style={{ width: "32rem", border: "none", margin:"0 auto", paddingTop:"2rem", paddingBottom:"2rem"}}>
+      <div className={`card`} style={{ width: "30rem", border: "none", margin:"0 auto", paddingBottom:"2rem"}}>
         <h4 className="card-title">{listing.title}</h4>
         <img
           src={listing.image?.url}
           className={`card-img-top`}
           alt={listing.title}
-          style={{ height: "21rem", width: "32rem", borderRadius: "1rem" }}
+          style={{ height: "15rem", width: "30rem", borderRadius: "1rem" }}
         />
         <br />
         <p>{listing.description}</p>
-        <p>&#8377;{listing.price}/night</p>
-        <p>{listing.country}</p>
-        <p>{listing.location}</p>
+        <p style={{lineHeight:"1"}}>&#8377;{listing.price}/night</p>
+        <p style={{lineHeight:"1"}}>{listing.country}</p>
+        <p style={{lineHeight:"1"}}>{listing.location}</p>
         <div style={{display:"flex", flexWrap:"wrap"}}>
         <Link className="btn btn-primary" style={{width:"6rem"}} to={`/listings/${listing._id}/edit`}>Edit</Link>
         <button className="btn btn-danger" onClick={() => handleDelete(listing._id)} style={{width:"6rem", marginLeft:"2rem"}}>Delete</button>

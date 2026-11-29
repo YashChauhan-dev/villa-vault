@@ -34,9 +34,9 @@ const NewListing = () => {
 
   return (
     <>
-      <h3>Create a new Listing</h3>
       <form onSubmit={handleSubmit}>
-        <div style={{ margin: "3rem 6rem 6rem 6rem" }}>
+        <div className="row mb-5">
+            <div className="col-8 offset-2">
           <div className="mb-3">
             <label htmlFor="title" className="form-label">
               Title:
@@ -85,7 +85,7 @@ const NewListing = () => {
           </div>
 
           <div className="row">
-            <div className="col">
+            <div className="col-3">
               <input
                 type="text"
                 className="form-control"
@@ -96,11 +96,11 @@ const NewListing = () => {
                 required
               />
             </div>
-            <div className="col">
+            <div className="col-3">
               <input
                 type="text"
                 className="form-control"
-                placeholder="Enter Country name here"
+                placeholder="Enter Country name"
                 aria-label="Last name"
                 name="country"
                 value={newListing.country}
@@ -108,7 +108,7 @@ const NewListing = () => {
                 required
               />
             </div>
-            <div className="col">
+            <div className="col-3">
               <input
                 type="text"
                 className="form-control"
@@ -119,9 +119,9 @@ const NewListing = () => {
                 required
               />
             </div>
+             <button className="btn btn-primary col-2">Submit</button>
           </div>
-          <br />
-          <button className="btn btn-primary">Submit</button>
+         </div>
         </div>
       </form>
     </>

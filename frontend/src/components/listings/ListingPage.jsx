@@ -16,18 +16,15 @@ const ListingPage = () => {
   }, []);
   return (
     <>
-      <h3>All listings</h3>
-      <Link className="btn btn-primary" to={`/listings/new`}>Create new listing</Link>
-
-      <div style={{display:"flex", flexWrap:"wrap", gap:"3rem", justifyContent:"center"}}>
+      <div style={{display:"flex", flexWrap:"wrap", gap:"1.5rem", justifyContent:"center"}}>
         {listings?.map((list) => (
             <Link key={list._id} to={`/listings/${list._id}`}  className="text-decoration-none">
-          <div className={`card ${styles.listCard}`} style={{ width: "22rem", border:"none"}}>
+          <div className={`card ${styles.listCard}`}>
             <img
               src={list.image.url}
               className={`card-img-top ${styles.cardImage}`}
               alt={list.title}
-              style={{ height: "16rem", width: "22rem" , borderRadius:"1rem"}}
+              style={{ height: "15rem", width: "16rem" , borderRadius:"0.5rem"}}
             />
             <br />
               <h6 className="card-title">{list.title}</h6>
